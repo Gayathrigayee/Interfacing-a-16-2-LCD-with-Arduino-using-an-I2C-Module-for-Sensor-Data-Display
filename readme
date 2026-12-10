@@ -14,9 +14,7 @@ To interface a **16×2 LCD display with Arduino UNO using an I2C module** and di
 * To display the sensor readings on the LCD.
 
 ## APPARATUS REQUIRED
-
-### Hardware
-
+## Hardware
 1. Arduino UNO
 2. 16×2 LCD Display
 3. I2C LCD Module (PCF8574 based)
@@ -25,7 +23,7 @@ To interface a **16×2 LCD display with Arduino UNO using an I2C module** and di
 6. Jumper wires
 7. USB cable
 
-### Software
+## Software
 
 1. Arduino IDE
 2. Arduino C/C++ programming language
@@ -35,15 +33,15 @@ To interface a **16×2 LCD display with Arduino UNO using an I2C module** and di
 
 ## COMPONENTS
 
-### 1. Arduino UNO
+## 1. Arduino UNO
 
 Arduino UNO is the microcontroller board used to read the DHT11 sensor data and send the data to the LCD.
 
-### 2. 16×2 LCD
+## 2. 16×2 LCD
 
 A 16×2 LCD can display **16 characters in each of 2 rows**. It is used to display the temperature and humidity values.
 
-### 3. I2C Module
+## 3. I2C Module
 
 The I2C module is connected to the LCD and allows communication using only two signal lines:
 
@@ -55,7 +53,7 @@ For Arduino UNO:
 * SDA → A4
 * SCL → A5
 
-### 4. DHT11 Sensor
+## 4. DHT11 Sensor
 
 The DHT11 sensor measures:
 
@@ -66,7 +64,7 @@ The sensor provides the readings through its digital data pin.
 
 ## CIRCUIT CONNECTIONS
 
-### LCD with I2C Module and Arduino UNO
+## LCD with I2C Module and Arduino UNO
 
 | I2C LCD Pin | Arduino UNO |
 | ----------- | ----------- |
@@ -127,7 +125,8 @@ The I2C module reduces the number of Arduino pins required for interfacing the L
 
 ## ARDUINO PROGRAM
 
-```cpp
+```
+cpp
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 #include <DHT.h>
@@ -198,9 +197,11 @@ The observed values may vary depending on the DHT11 sensor readings or Wokwi sim
 
 The LCD displays the sensor readings approximately as:
 
-```text
+```
+text
 Temp: 28.0°C
 Humidity: 56.0%
+
 ```
 
 The values are continuously updated according to the DHT11 sensor.
