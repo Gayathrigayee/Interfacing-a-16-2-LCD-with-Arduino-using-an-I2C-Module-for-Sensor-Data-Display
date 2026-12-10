@@ -14,7 +14,7 @@ To interface a **16×2 LCD display with Arduino UNO using an I2C module** and di
 * To display the sensor readings on the LCD.
 
 ## APPARATUS REQUIRED
-## Hardware
+ Hardware
 1. Arduino UNO
 2. 16×2 LCD Display
 3. I2C LCD Module (PCF8574 based)
